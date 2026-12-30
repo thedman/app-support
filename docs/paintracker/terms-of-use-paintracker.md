@@ -1,7 +1,7 @@
 # Terms of Use (End User License Agreement)
 
 **Pain Tracker Log**  
-*Last updated: February 26, 2026*
+*Last updated: December 30, 2026*
 
 ---
 
@@ -61,7 +61,7 @@ Pain Tracker Log offers optional in-app purchases managed through Apple's App St
 
 ## Health Data
 
-All health data you enter into the App is stored locally on your device only. We do not collect, transmit, or share any health or personal data. See our Privacy Policy for full details.
+Your diary is stored locally. Device backups, optional weather requests and reports you choose to share can involve other services. See our Privacy Policy for full details.
 
 ---
 
